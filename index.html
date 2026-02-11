@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxea RP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>Luxea RP</h1>
+    <nav>
+        <a href="#accueil">Accueil</a>
+        <a href="#boutique">Boutique</a>
+        <a href="#faq">FAQ</a>
+        <a href="#contact">Contact</a>
+        <a href="#equipe">Équipe</a>
+    </nav>
+</header>
+
+<section id="accueil" class="hero">
+    <h2>Bienvenue sur Luxea RP</h2>
+    <p>Plongez dans un univers RP moderne et luxueux.</p>
+    <button class="btn" onclick="alert('Lien rejoindre serveur')">Rejoindre le serveur</button>
+    <button class="btn" onclick="alert('Boutique IRL non connectée')">Acheter crédits IRL</button>
+</section>
+
+<section id="boutique">
+    <h2 class="section-title">Boutique IRL</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Pack RSA 1 mois</h3>
+            <p>5€ = 1 mois de RSA (1000$/h en jeu)</p>
+            <button class="btn" onclick="alert('Paiement PayPal à connecter')">Acheter</button>
+        </div>
+        <div class="card">
+            <h3>Pack VIP</h3>
+            <p>10€ = 2 mois + bonus exclusif</p>
+            <button class="btn" onclick="alert('Paiement PayPal à connecter')">Acheter</button>
+        </div>
+    </div>
+</section>
+
+<section id="faq">
+    <h2 class="section-title">FAQ & Règles</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Comment acheter des crédits ?</h3>
+            <p>Utilisez les boutons de la boutique avec PayPal ou Stripe (à connecter).</p>
+        </div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2 class="section-title">Contact / Support</h2>
+    <form onsubmit="alert('Formulaire à connecter'); return false;">
+        <input type="text" placeholder="Nom" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Message" required></textarea>
+        <button class="btn" type="submit">Envoyer</button>
+    </form>
+</section>
+
+<section id="equipe">
+    <h2 class="section-title">Notre Équipe</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Admin Principal</h3>
+            <p>Responsable du serveur et de l’expérience RP.</p>
+        </div>
+        <div class="card">
+            <h3>Modérateur</h3>
+            <p>Assure le respect des règles et l’aide des joueurs.</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Luxea RP | Tous droits réservés
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
